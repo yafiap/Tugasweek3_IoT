@@ -19,7 +19,7 @@
 #define PIR_PIN 12
 #define LED_PIN 15
 
-const unsigned long HOLD_MS = 5000; // lampu tetap nyala 5 detik setelah gerakan terakhir
+const unsigned long HOLD_MS = 5000; 
 
 FirebaseData fbdo;
 FirebaseAuth auth;
@@ -79,7 +79,6 @@ void bacaPir()
   }
 }
 
-// Lampu jalan di task sendiri, jadi tetap responsif walau WiFi/Firebase/Blynk lambat
 void taskLampu(void *)
 {
   for (;;)
